@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-night-950: #070b16;
+  --color-night-900: #0b1020;
+  --color-night-800: #141a2e;
+  --color-night-700: #1f2742;
+  --color-gold-300: #ffd666;
+  --color-gold-400: #f5b301;
+  --color-gold-500: #d99a00;
+  --color-canvas: #f5f6fa;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas text-slate-800 antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-indigo-500;
+  }
+}
+
+@utility card {
+    @apply rounded-2xl bg-white shadow-[0_1px_2px_rgba(16,24,40,0.05)] ring-1 ring-slate-200/80;
+  }
+
+@utility btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+@utility btn-primary {
+    @apply btn bg-night-900 text-white hover:bg-night-700;
+  }
+
+@utility btn-gold {
+    @apply btn bg-gold-400 text-night-950 hover:bg-gold-300;
+  }
+
+@utility btn-ghost {
+    @apply btn bg-white text-slate-700 ring-1 ring-slate-300 hover:bg-slate-50;
+  }
+
+@utility btn-danger {
+    @apply btn bg-rose-600 text-white hover:bg-rose-500;
+  }
+
+@utility input {
+    @apply block w-full rounded-lg border-0 bg-white px-3 py-2 text-sm text-slate-900 ring-1 ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-indigo-500 focus:outline-none;
+  }
+
+@utility input-error {
+    @apply ring-rose-400 focus:ring-rose-500;
+  }
+
+@utility label {
+    @apply mb-1 block text-xs font-semibold text-slate-600;
+  }
+
+@utility th {
+    @apply whitespace-nowrap px-4 py-2.5 text-left text-[11px] font-semibold uppercase tracking-wider text-slate-500;
+  }
+
+@utility td {
+    @apply whitespace-nowrap px-4 py-3 text-sm;
+  }

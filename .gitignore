@@ -1,0 +1,5 @@
+node_modules
+dist
+*.sqlite
+.vercel
+.DS_Store
